@@ -1,0 +1,299 @@
+/* === TEMA VANTABLACK (#000000 TOTAL) & LARANJA VIVO === */
+
+:root {
+    --black-void: #000000;
+    --border-subtle: #331400;
+    --border-mid: #7a3000;
+    --border-bright: #e65c00;
+    --accent-main: #ff6a00;
+    --accent-hover: #ff8c2e;
+    --accent-dim: #cc4e00;
+    --text-main: #d8d8d8;
+    --text-muted: #7a7a7a;
+}
+
+/* Fundo 100% preto absoluto */
+html, body {
+    background: var(--black-void) !important;
+    background-color: var(--black-void) !important;
+    background-image: none !important;
+    color: var(--text-main) !important;
+    scrollbar-color: var(--border-mid) #000000;
+}
+
+::-webkit-scrollbar {
+    width: 9px;
+    height: 9px;
+    background: #000000 !important;
+}
+::-webkit-scrollbar-track {
+    background: #000000 !important;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--border-mid) !important;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-main) !important;
+}
+
+/* Links */
+a, a:visited {
+    color: var(--accent-main) !important;
+    text-decoration: none;
+}
+a:hover {
+    color: var(--accent-hover) !important;
+    text-decoration: underline;
+}
+
+/* Barras superior e inferior de boards */
+div.boardlist,
+div.boardlist.top,
+div.boardlist.bottom {
+    background: var(--black-void) !important;
+    background-color: var(--black-void) !important;
+    color: var(--text-muted) !important;
+    border-bottom: 1px solid var(--border-subtle) !important;
+}
+div.boardlist a {
+    color: var(--accent-dim) !important;
+}
+div.boardlist a:hover {
+    color: var(--accent-hover) !important;
+}
+
+/* Títulos, avisos e divisórias */
+header h1,
+div.title,
+h1, h2, h3 {
+    color: var(--accent-main) !important;
+    text-shadow: none !important;
+}
+div.subtitle,
+div.blotter {
+    color: var(--text-muted) !important;
+}
+hr {
+    border: none !important;
+    border-top: 1px solid var(--border-subtle) !important;
+}
+div.banner {
+    background: var(--black-void) !important;
+    color: var(--accent-main) !important;
+    border: 1px solid var(--border-mid) !important;
+}
+
+/* Caixas de resposta (replies) em preto puro */
+div.post.reply {
+    background: var(--black-void) !important;
+    background-color: var(--black-void) !important;
+    border: 1px solid var(--border-subtle) !important;
+    border-left: 2px solid var(--border-mid) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    color: var(--text-main) !important;
+}
+
+/* Post destacado ao clicar em quote */
+div.post.reply.highlighted,
+div.post.reply:target {
+    background: #0d0500 !important;
+    border: 1px solid var(--border-bright) !important;
+    border-left: 3px solid var(--accent-main) !important;
+}
+
+/* Preview flutuante (nativo e de posts minimizados) */
+body div.post-hover,
+body [id^="post-hover"],
+body [id^="posthover"],
+body div.custom-quote-preview {
+    background: var(--black-void) !important;
+    border: 1px solid var(--border-bright) !important;
+    border-left: 3px solid var(--accent-main) !important;
+    box-shadow: 0 0 22px #000000 !important;
+}
+
+/* Cabeçalho do post */
+p.intro span.subject {
+    color: var(--accent-hover) !important;
+    font-weight: bold;
+}
+p.intro span.name {
+    color: var(--accent-main) !important;
+    font-weight: bold;
+}
+p.intro span.trip {
+    color: var(--accent-hover) !important;
+}
+p.intro time {
+    color: var(--text-muted) !important;
+}
+p.intro a.post_no {
+    color: #8f8f8f !important;
+}
+p.intro a.post_no:hover {
+    color: var(--accent-hover) !important;
+}
+p.fileinfo,
+p.fileinfo span {
+    color: var(--text-muted) !important;
+}
+
+/* Backlinks e botões [-] / [+] */
+.mentioned a,
+a.mentioned,
+.custom-hide-post-btn,
+.hide-thread-link {
+    color: var(--accent-main) !important;
+}
+.custom-hide-post-btn:hover,
+.hide-thread-link:hover {
+    color: #ffffff !important;
+}
+
+/* Greentext */
+span.quote {
+    color: #78b33e !important;
+}
+
+/* Spoilers */
+span.spoiler {
+    background: #291000 !important;
+    color: #291000 !important;
+    padding: 0 2px;
+}
+span.spoiler:hover {
+    background: #140800 !important;
+    color: #e8e8e8 !important;
+}
+
+/* Formulários, Quick Reply, botão flutuante e inputs */
+form table tr th,
+#quick-reply th,
+#quick-reply .handle {
+    background: var(--black-void) !important;
+    color: var(--accent-main) !important;
+    border: 1px solid var(--border-subtle) !important;
+}
+#quick-reply,
+#quick-reply table {
+    background: var(--black-void) !important;
+    border: 1px solid var(--border-mid) !important;
+}
+#quick-reply-btn,
+.quick-reply-btn,
+#thread-quick-reply a,
+a.quick-reply-btn {
+    background: var(--black-void) !important;
+    color: var(--accent-main) !important;
+    border: 1px solid var(--border-mid) !important;
+    box-shadow: none !important;
+}
+#quick-reply-btn:hover,
+.quick-reply-btn:hover,
+#thread-quick-reply a:hover,
+a.quick-reply-btn:hover {
+    background: #331400 !important;
+    color: var(--accent-hover) !important;
+    border-color: var(--accent-main) !important;
+}
+input[type="text"],
+input[type="password"],
+input[type="number"],
+textarea,
+select {
+    background: var(--black-void) !important;
+    color: #e0e0e0 !important;
+    border: 1px solid var(--border-subtle) !important;
+}
+input[type="text"]:focus,
+input[type="password"]:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--accent-main) !important;
+    outline: none !important;
+}
+input[type="submit"],
+input[type="button"],
+button {
+    background: var(--black-void) !important;
+    color: #e0e0e0 !important;
+    border: 1px solid var(--border-mid) !important;
+    cursor: pointer;
+    padding: 3px 8px;
+}
+input[type="submit"]:hover,
+input[type="button"]:hover,
+button:hover {
+    background: #3d1800 !important;
+    border-color: var(--accent-main) !important;
+    color: #ffffff !important;
+}
+
+/* Janela de Opções e menus suspensos */
+#options_div,
+#options_tablist,
+.options_tab,
+#post-menu,
+.post-menu,
+ul.post-submenu {
+    background: var(--black-void) !important;
+    background-color: var(--black-void) !important;
+    color: var(--text-main) !important;
+    border-color: var(--border-mid) !important;
+}
+#options_tablist {
+    border-right: 1px solid var(--border-subtle) !important;
+}
+.options_tab_icon,
+.options_tab_icon i,
+.options_tab_icon span {
+    color: var(--accent-dim) !important;
+}
+.options_tab_icon.active,
+.options_tab_icon.active i,
+.options_tab_icon.active span,
+.options_tab_icon:hover,
+.options_tab_icon:hover i,
+.options_tab_icon:hover span {
+    color: var(--accent-hover) !important;
+}
+
+/* Catálogo e paginação */
+.theme-catalog div.thread,
+.grid-li,
+div.pages {
+    background: var(--black-void) !important;
+    border: 1px solid var(--border-subtle) !important;
+    color: var(--text-muted) !important;
+}
+.theme-catalog div.thread:hover,
+.grid-li:hover {
+    border-color: var(--accent-main) !important;
+}
+
+div.post p.intro span.custom-hide-post-btn,
+div.post p.intro span.custom-hide-post-btn:hover {
+    background: #1f0c00 !important;
+    color: #ff6a00 !important;
+    border: 1px solid #a64400 !important;
+    border-radius: 2px;
+    width: 17px;
+    height: 16px;
+    line-height: 14px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 13px;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+div.post p.intro span.custom-hide-post-btn.is-hidden,
+div.post p.intro span.custom-hide-post-btn.is-hidden:hover {
+    background: #000000 !important;
+    color: #993f00 !important;
+    border-color: #4d2000 !important;
+}
+div.post p.intro span.custom-hide-post-btn::before,
+div.post p.intro span.custom-hide-post-btn::after {
+    content: none !important;
+}
